@@ -1,0 +1,14 @@
+{
+  "name": "peri-ruzgari",
+  "version": "1.0.0",
+  "main": "expo/AppEntry.js",
+  "scripts": { "start": "expo start" },
+  "dependencies": {
+    "expo": "~56.0.0",
+    "expo-status-bar": "~56.0.4",
+    "react": "19.2.3",
+    "react-native": "0.85.3",
+    "react-native-webview": "13.16.1"
+  },
+  "private": true
+}
